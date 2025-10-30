@@ -1,0 +1,139 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+}
+.auth-page {
+  text-align: center;
+  margin-top: 100px;
+}
+.auth-page a {
+  display: inline-block;
+  padding: 12px 20px;
+  margin: 10px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+.header h1 {
+  margin: 0;
+}
+.header button {
+  padding: 8px 12px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.top-searches {
+  background: #eee;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 20px 0;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.top-searches span {
+  font-weight: bold;
+}
+.top-searches button {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.search-bar {
+  margin: 20px 0;
+}
+.search-bar input {
+  width: 300px;
+  padding: 10px;
+  font-size: 16px;
+}
+.search-bar button {
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.search-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+  padding: 10px;
+  background: #e6f7ff;
+  border: 1px solid #b3e0ff;
+  border-radius: 5px;
+}
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+.image-card {
+  position: relative;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  overflow: hidden;
+  cursor: pointer;
+}
+.image-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+.image-card .checkbox {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 20px;
+  height: 20px;
+  background: white;
+  border: 2px solid #007bff;
+  border-radius: 3px;
+}
+.image-card input[type="checkbox"] {
+  opacity: 0; /* Hide checkbox, we style the .checkbox div */
+}
+.image-card.selected .checkbox {
+  background-color: #007bff;
+}
+.image-card.selected img {
+  opacity: 0.7;
+}
+.search-history {
+  background: #f9f9f9;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+.search-history h3 {
+  margin-top: 0;
+}
+.search-history ul {
+  list-style: none;
+  padding: 0;
+}
+.search-history li {
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+}
